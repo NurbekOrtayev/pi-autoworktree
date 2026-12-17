@@ -1,0 +1,56 @@
+{
+  "name": "pi-autoworktree",
+  "version": "0.1.0-beta.1",
+  "description": "Lazy, session-owned Git worktrees for Pi",
+  "type": "module",
+  "author": "NurbekOrtayev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NurbekOrtayev/pi-autoworktree.git"
+  },
+  "homepage": "https://github.com/NurbekOrtayev/pi-autoworktree#readme",
+  "bugs": {
+    "url": "https://github.com/NurbekOrtayev/pi-autoworktree/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "tag": "beta",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "pi-package",
+    "git",
+    "worktree"
+  ],
+  "files": [
+    "index.ts",
+    "src",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run typecheck && npm test && npm run check:package",
+    "check:package": "node test/package.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.10.0",
+    "@earendil-works/pi-coding-agent": "1.10.0",
+    "@types/node": "^22.19.19",
+    "typescript": "^6.0.0"
+  }
+}
