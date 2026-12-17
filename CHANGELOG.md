@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.0
+
+- First stable release. Install with `pi install npm:pi-autoworktree`.
+- No runtime changes since the release candidate.
+
 ## 0.1.0-beta.1
 
 - Create a session-owned Git worktree on the first mutation, or manually with `/wt create`.

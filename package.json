@@ -1,6 +1,6 @@
 {
   "name": "pi-autoworktree",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0",
   "description": "Lazy, session-owned Git worktrees for Pi",
   "type": "module",
   "author": "NurbekOrtayev",
@@ -15,7 +15,7 @@
   },
   "publishConfig": {
     "access": "public",
-    "tag": "beta",
+    "tag": "latest",
     "registry": "https://registry.npmjs.org/"
   },
   "keywords": [

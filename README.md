@@ -2,12 +2,12 @@
 
 Give each [Pi](https://pi.dev/) editing session its own Git branch and worktree. Ask questions and inspect files without creating a checkout. Start editing and Pi routes supported tools into a new worktree based on the current HEAD.
 
-**Beta:** tested with Pi 1.10.0 on macOS. This is a workflow tool, not a security boundary. Review the [limits](#limits-and-recovery) before using it with other extensions.
+Tested with Pi 1.10.0 on macOS. This is a workflow tool, not a security boundary. Review the [limits](#limits-and-recovery) before using it with other extensions.
 
-## Install the beta
+## Install
 
 ```sh
-pi install npm:pi-autoworktree@beta
+pi install npm:pi-autoworktree
 ```
 
 Start a new Pi session inside a Git project. Run `/wt status` to verify that the extension loaded. If you already have a local copy, use only one installation at a time. To unregister the npm package, run `pi remove npm:pi-autoworktree`.

@@ -1,6 +1,6 @@
 # Release checklist
 
-Beta releases use the npm `beta` dist-tag, never `latest`. Do not publish development snapshots.
+Stable releases use the npm `latest` dist-tag. Do not publish development snapshots.
 
 1. Confirm the active GitHub and npm identities, the repository URL, the package name and release permissions.
 2. Review all tracked files, package contents, license, changelog, version, lockfile and README. Confirm the public archive matches the package test allowlist.
